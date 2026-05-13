@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Workout Tracker</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<h1>Workout Tracker</h1>
+<form>
+<label>Exercise Name<input type="text" id="exercise" 
+required>:</label>
+<label>Duration<input type="number" 
+id="duration" required></label>
+<label>Calories Burned<input type="number" 
+id="calories" required></label>
+<label>data of workout<input type="date" id="date" 
+required></label>
+<button type="button" onclick="addWorkout()">Submit</button>
+</form>
+<h2>Workout History</h2>
+<table>
+<tr>
+<th>Exercise Name</th>
+<th>Duration</th>
+<th>Calories Burned</th>
+<th>Date</th>
+</tr>
+</table>
+<script src="script.js"></script>
+</body>
+</html>
